@@ -37,3 +37,5 @@ const first =document.createElement("h1")
 first.textContent="Some text"
 
 document.body.appendChild(first)
+
+first.remove()
